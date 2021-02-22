@@ -1,0 +1,22 @@
+This program should allow you to do the following:
+* Open an existing Couchbase Lite Database and view the contents
+* copy/paste a table
+* delete a table
+* Add dictionary entry
+* Add an array of intrinsic items as a value (string, number)  Note an array of strings are denoted by [], e.g. items : [ item1, item2, item3]
+* Delete entry
+* Change a value
+* Change a key
+* Copy/paste an (dictionary) array item
+* Delete an array item
+* Save a new table to the database
+* Save a table change to the database
+* Add a picture as a value
+* View a picture
+* Add new table
+* Render timestamp into a date
+* Add date as a value
+* Modify value array fields (bodies of water)
+* Copy/paste dictionary item
+* TODO: Add dictionary array item
+* TODO: finish the creating a new database thread
